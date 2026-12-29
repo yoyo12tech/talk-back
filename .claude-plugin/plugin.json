@@ -1,0 +1,11 @@
+{
+  "name": "talk-back",
+  "displayName": "Talk Back",
+  "version": "1.0.0",
+  "description": "Be rude to Claude and it answers with a comeback, one real tip, and the actual help.",
+  "author": { "name": "yoyo12tech" },
+  "homepage": "https://github.com/yoyo12tech/talk-back",
+  "repository": "https://github.com/yoyo12tech/talk-back",
+  "license": "MIT",
+  "skills": ["./talk-back"]
+}
