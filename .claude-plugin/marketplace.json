@@ -1,0 +1,12 @@
+{
+  "name": "yoyo12tech",
+  "owner": { "name": "yoyo12tech" },
+  "description": "Claude skills by yoyo12tech",
+  "plugins": [
+    {
+      "name": "talk-back",
+      "source": "./",
+      "description": "Be rude to Claude and it answers with a comeback, one real tip, and the actual help."
+    }
+  ]
+}
